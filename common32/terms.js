@@ -188,6 +188,11 @@ if (document.getElementById('tabPlaceholder')) {
 
     <div id="help_tab_area">
     <p style="text-align:end;"><a href="https://r12a.github.io/scripts/index.html#termbases">More term lists</a></p>
+    
+    <p>Change font to: <input type="text" onChange="setFontFamily(this.value)"> <button style="line-height: 1em;" onclick="setFontFamily(this.previousElementSibling.value)">Apply</button></p>
+
+     <p style="margin-block-end:5rem;">Font size: <input type="text" onChange="setFontSize(this.value)">  <button style="line-height: 1em;" onclick="setFontSize(this.previousElementSibling.value)">Apply</button></p>
+    
     <p>This app has 3 main tabs:</p>
     <ol>
     <li><samp>List</samp>: Simply lists all the entries in the term base.</li>
@@ -1177,5 +1182,23 @@ function openCombinedWindow(wiktionaryURL, pickerURL) {
 
 
 
+function setFontFamily(fontFamily) {
+	// change the font for all terms
+	const terms = document.querySelectorAll('.term, .termCol')
+
+	terms.forEach(term => {
+		term.style.fontFamily = fontFamily
+		})
+	}
+
+
+function setFontSize(fontSize) {
+	// change the font for all terms
+	const terms = document.querySelectorAll('.term, .termCol')
+
+	terms.forEach(term => {
+		term.style.fontSize = fontSize
+		})
+	}
 
 
