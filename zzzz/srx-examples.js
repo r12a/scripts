@@ -94,6 +94,75 @@ autoExpandExamples.srx = `
 𑡠𑡵𑡯|tree|ɖaː.,la||डाल
 𑡪𑡸𑡞𑡾|tree|bu.,ʈa||बूट
 𑡛𑡵𑡾𑡖𑡼𑡯|forest|d͡ʒãː.,ɡo.,la||जांगोल
+𑡠𑡷𑡾𑡖𑡵|stick|ɖĩ.,ɡaː||डिंगा
+𑡩𑡯|fruit|pʰa.,la||फल
+𑡪𑡷𑡛|seed|biː.,d͡ʒa||बीज
+𑡨𑡵𑡙𑢀𑡙𑡷|leaf|paː.,›,tt͡ʃiː||पाच्ची
+𑡛𑢀𑡛𑡼𑡠|root|›,dd͡ʒo.,ɖa||ज्जोड
+𑡳𑢁𑡺𑡔𑡠𑢁𑡵|tree bark|ʃe.,ka.,ɽaː||शेकड़ा
+𑡩𑡸𑡯|flower|pʰu.,la||फूल
+𑡖𑡵𑡳|grass|ɡaː.,sa||गास
+𑡕𑡼𑡠|grass|kʰo.,ɖa||खोड
+𑡨𑡵𑡖𑡼𑡓|rope|paː.,ɡo.,e||पागोए
+𑡙𑡵𑡬𑡠𑡷|skin|t͡ʃaː.,ma.,ɖiː||चामडी
+𑡕𑡵𑡯|skin|kʰaː.,la||खाल
+𑡬𑡵𑡳|meat|maː.,sa||मास
+𑡯𑡼𑡒𑡸|blood|lo.,uː||लोऊ
+𑡴𑡵𑡠𑢁𑡔𑡷|bone|haː.,ɽa.,kiː||हाड़की
+𑡙𑡼𑡮𑡪𑡷|fat|t͡ʃo.,ra.,biː||चोरबी
+𑡐𑡵𑡾𑡠𑡵|egg|ãː.,ɖaː||आंडा
+𑡳𑢁𑡷𑡾𑡖|horn|ʃĩ.,ɡa||शिंग
+𑡯𑡷𑡾𑡖|tail|lĩː.,ɡa||लींग
+𑡳𑡸𑡮𑡸𑡛|sun|suː.,ruː.,d͡ʒa||सुरुज
+𑡞𑡷𑡔𑢀𑡔𑡷|moon|ti.,›,kkiː||टिक्की
+𑡣𑡵𑡮𑡵|star|taː.,raː||तारा
+𑡨𑡵𑡢𑡷|water|paː.,ɳiː||पाणी
+𑡙𑡷𑡳𑢁|water|t͡ʃiː.,ʃa||चीश
+𑡪𑡮𑢀𑡕𑡵|rain|ba,r.,kaː||बर्खा
+𑡧𑡼𑡑𑡞|river|no.,i.,ʈa||नोइट
+𑡛𑡷𑡯|lake|d͡ʒiː.la||जील
+𑡣𑡸𑡾𑡳|sea|tũː.,sa||तुंस
+𑡕𑡵𑡮𑡼|salt|kʰaː.,ro||खारो
+𑡯𑡸𑡢|salt|luː.,ɳa||लूण
+𑡨𑡵𑡤𑡼𑡮|stone|paː.,tʰo.,ra||पाथोर
+𑡮𑡺𑡣𑡵|sand|re.,taː||रेता
+𑡦𑡼𑡮𑢀𑡣𑡷|earth|dʰo,r.,tiː||धोर्ती
+𑡪𑡵𑡥𑡼𑡯|cloud|baː.,do.,la||बादोल
+𑡔𑡸𑡓𑡠|fog|kuː.,e.,ɖa||कुएड
+𑡖𑡼𑡑𑡢|sky|ɡo.,i.,ɳa||गोइण
+𑡪𑡵𑡖𑡸𑡮|wind|baː.,ɡuː.,ra||बागुर
+𑡴𑡷𑡒𑡾|snow|hiː.,ũ||हीउं
+𑡴𑡷𑡒𑡾|ice|hi.,ũ||हिउं
+𑡦𑡸𑡐𑡵𑡾|smoke|dʰuː.,ãː||धुआं
+𑡐𑡵𑡖|fire|aː.,ɡa||आग
+𑡕𑡺|ash|kʰe||खे
+𑡛𑡼𑡯𑡵𑡢𑡼|to burn|d͡ʒo.,laː.,ɳo||जोलाणो
+𑡳𑢁𑡼𑡠𑡼𑡔|road|ʃo.,ɖo.,ka||शोडोक
+𑡦𑡵𑡮|mountain|dʰaː.,ra||धार
+𑡯𑡵𑡯|red|laː.,la||लाल
+𑡴𑡼𑡮𑡼|green|ho.,ro||होरो
+𑡨𑡷𑡭𑡸𑡯𑡼|yellow|piː.,juː.,lo||पीयुलो
+𑡙𑡷𑡞𑡼|white|t͡ʃi.,ʈo||चिटो
+𑡔𑡵𑡯𑡼|black|kaː.,lo||कालो
+𑡮𑡵𑡣|night|raː.,to||रात
+𑡥𑡺𑡳|day|de.,sa||देस
+𑡳𑡵𑡯|year|saː.,la||साल
+𑡣𑡣𑡵|warm|ta.,taː||तता
+𑡳𑢁𑡺𑡯𑢀𑡯𑡼|cold|ʃe.,›,llo||शेल्लो
+𑡪𑡵𑡥𑢀𑡥𑡵|full|baː.,›,ddaː||बाद्दा
+𑡧𑡸𑡨𑢁𑡵|new|nuː.,vaː||नूवा
+𑡨𑡸𑡮𑡵𑡢𑡼|old|puː.,raː.,ɳo||पुराणो
+𑡪𑡼𑡠𑡷𑡭𑡵 𑡪𑡺𑡔𑡵𑡮|good|bo.,ɖi.,jaː, ,be.,kaː.,ra||बोडिया बेकार
+𑡗𑡼𑡞𑡷𑡭𑡵|bad|ɡʰo.,ʈi.,jaː||घोटिया
+𑡖𑡸𑡯|round|ɡuː.,la||गुल
+𑡫𑡷𑡛𑢀𑡛𑡼|wet|bʰiː.,›,dd͡ʒo||भीज्जो
+𑡳𑢁𑡸𑡔𑡼|dry|ʃuː.,ko||शुको
+𑡧𑡼𑡛𑡷𑡔|near|no.,d͡ʒi.,ka||नोजिक
+𑡥𑡸𑡮𑡔𑡼|far|duː.,ra.,ko||दुरको
+𑡳𑡸𑡾𑡨𑢁𑡵|right|sũː.,vaː||सुंवा
+𑡠𑡺𑡮𑡵|left|ɖe.,raː||डेरा
+𑡧𑡵𑡒𑡸|name|naː.,uː||नाऊ
+
 
 
 
