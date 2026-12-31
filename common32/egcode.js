@@ -32,6 +32,9 @@ function showCharacterDetails (evt) {
         if (imageLocn) chars = imageLocn.alt.trim()
         else chars = codepointLocn.querySelector('bdi').textContent.trim()
         }
+    
+    // remove any dotted circles
+    chars = chars.replace(/◌/g,'')
     //console.log('**** chars',chars)
     
     // decide whether to replace existing details or add to them (for listItems)
