@@ -1682,7 +1682,12 @@ function buildCharacterBox (node) {
         const splitList = [...src]
         charForLookup = showLast ? (splitList[1] || splitList[0] || '') : (splitList[0] || '')
         }
-
+    // remove any data-ignore characters before lookup
+    if (ignoreset.size) {
+        charForLookup = [...charForLookup]
+            .filter(ch => !ignoreset.has(ch))
+            .join('')
+        }
     // Build index id only if inside #index element (preserve behaviour)
     const indexId = node.closest('#index') ? ` id="index${ src }"` : ''
 
@@ -1718,7 +1723,9 @@ function buildCharacterBox (node) {
     // Build primary glyph span with optional highlight, font, lang, dir and title
     const highlightClass = highlights[i] ? ' highlight' : ''
     const langAttr = ds.lang ? ` lang="${ ds.lang }"` : ` lang="${ window.langTag }"`
-    const title = (sheet[src] && cols.ucsName !== undefined) ? sheet[src][cols.ucsName] : ''
+    //const title = (sheet[src] && cols.ucsName !== undefined) ? sheet[src][cols.ucsName] : ''
+    const title = (sheet[charForLookup] && cols.ucsName !== undefined)
+    ? sheet[charForLookup][cols.ucsName] : ''
     out += `<span class="listItem${ highlightClass }"${ fontAttr }${ dirn }${ langAttr } title="${ title }">${ src }</span>`
 
     // Extra second-row characters (preserve alignment)
