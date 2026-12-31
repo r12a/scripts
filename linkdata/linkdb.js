@@ -3250,6 +3250,20 @@ usedfor:"Jurchen [juc]",
 
 
 
+script:"Sirmauri", code:"Zzzz", name:"", type:"Abugida",
+origin:"SAsia",
+info:{ wikipedia:"Sirmauri", omniglot:"" },
+local: [ ],
+layout: [   ],
+charts: [ ["Sirmauri", "11850"] ],
+scriptNotes: [["Sirmauri", "zzzz/srx.html"]],
+charNotesList:["Sirmauri", "zzzz/block.html"],
+terms: [["Sirmauri", "zzzz/srx_vocab.html"]],
+pickers: [["Sirmauri", "zzzz-srx"]],
+orthoChart: false,
+ssHistory: "ngc339csy8",
+htmlchapter: "",
+usedfor: "Sirmauri [srx]",
 
 
 }
