@@ -183,6 +183,8 @@ autoExpandExamples.srx = `
 
 
 
+@ unicode proposal
+𑡪𑡵𑡮𑡷-𑡪𑡵𑡮𑡷||baːriː-baːriː||बारी-बारी
 
 
 
@@ -194,18 +196,18 @@ autoExpandExamples.srx = `
 // automatically creates Online Resources section, if markup is uncommented in xx.html
 
 termLists = [
+{
+"title":"Wiktionary, Module:Swadesh/data/srx",
+"url":"https://en.wiktionary.org/wiki/Module:Swadesh/data/srx",
+"notes":"Devanagari. Can be automatically transformed to Sirmauri using the Sirmauri workbench."
+},
+
+{
+"title":"Wikipedia, Swadesh list",
+"url":"https://en.wikipedia.org/wiki/Swadesh_list",
+"notes":"Use in conjunction with the previous link to establish meanings.",
+},
 /*
-{
-"title":"Wiktionary, Eastern Cham lemmas",
-"url":"https://en.wiktionary.org/wiki/Category:Eastern_Cham_lemmas",
-},
-
-{
-"title":"Austronesian Basic Vocabulary Database, Phan Rang Cham (Eastern Cham)",
-"url":"https://abvd.eva.mpg.de/austronesian/language.php?id=371&sort=item",
-"notes":"Latin only",
-},
-
 {
 "title":"Living Dictionaries",
 "url":"https://livingdictionaries.app/sora/entries/list",
