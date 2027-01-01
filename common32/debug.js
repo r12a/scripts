@@ -1,4 +1,4 @@
-var trace = true // set to true to enable reporting
+var trace = false // set to true to enable reporting
 
 // add all or a list of functions to trace
 var functionList = `
