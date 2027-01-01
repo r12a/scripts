@@ -3250,7 +3250,7 @@ usedfor:"Jurchen [juc]",
 
 
 
-script:"Sirmauri", code:"Zzzz", name:"", type:"Abugida",
+zzzz:{ script:"Sirmauri", code:"Zzzz", name:"", type:"Abugida",
 origin:"SAsia",
 info:{ wikipedia:"Sirmauri", omniglot:"" },
 local: [ ],
@@ -3264,7 +3264,7 @@ orthoChart: false,
 ssHistory: "ngc339csy8",
 htmlchapter: "",
 usedfor: "Sirmauri [srx]",
-
+},
 
 }
 
